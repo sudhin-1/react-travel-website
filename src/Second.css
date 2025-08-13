@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#p-1{
+  margin: 200px 0 0 200px;
+}
+
+#p-2{
+  margin: 0 0 0 200px;
+}
+
+.title{
+    padding:50px 0 100px 0;
+}
+
+.res{
+    height: 300px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+#class1{
+    background-image: url(https://i.pinimg.com/1200x/c7/d2/08/c7d20847723a65c2c37601a0f70655b3.jpg);
+    background-size: cover;
+}
+
+#class2{
+    background-image: url(https://i.pinimg.com/1200x/8b/cb/72/8bcb7201d594d6bd6b15ee1e296a7022.jpg);
+    background-size: cover;
+}
+
+#class3{
+    background-image: url(https://i.pinimg.com/1200x/aa/a9/eb/aaa9eb1d21e78f1b72803905dd0adc46.jpg);
+    background-size: cover;
+}
+
+#para{
+    font-family: "Radley", serif;
+}
+
+.line{
+    padding-bottom: 50px;
+}

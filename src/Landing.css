@@ -1,0 +1,30 @@
+
+body{
+        margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#bg1 {
+    background-image: url(/bg-1.jpg);
+    background-size: cover;
+    width: 100vw;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+
+
+
+
+#text {
+    color: #dce3df;
+}
+
+#explore {
+    background-color: #2e3b22;
+    border-radius: 500px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
